@@ -1,0 +1,10 @@
+medicalrag.egg-info/
+__pycache__/
+*.pyc
+.env
+data/
+logs/
+medicalrag.egg-info/
+PKG-INFO 
+pyproject.toml
+.python-version
