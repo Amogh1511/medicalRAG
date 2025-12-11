@@ -1,0 +1,17 @@
+langchain
+langchain_community
+langchain_core
+faiss-cpu
+python-dotenv
+pymongo >= 4.15.4
+certifi
+pdfplumber
+langchain_huggingface
+huggingface_hub
+pypdf
+gradio
+sentence-transformers
+PyMuPDF
+pydantic
+
+-e .
